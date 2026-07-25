@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Package builds
+*.egg-info/
+
+# VS Code
+.vscode/
+
+# Temporary files
+tempCodeRunnerFile.py
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+# Raw data
+raw/*
+!raw/.gitkeep
+
+# Generated images/html
+data/images/*
+data/html/*

@@ -1,0 +1,30 @@
+{
+    "reconnection_strategy": {
+        "timeout": 10,
+        "max_retries": 5,
+        "user_agent": "MissingPersonsETL/1.0",
+        "backoff_factor": 1.5,
+        "allowed_methods": ["GET", "HEAD"],
+        "status_forcelist": [429, 500, 502, 503, 504]
+    },
+    "url_edomex":"https://cobupem.edomex.gob.mx/boletines-personas-desaparecidas",
+    
+    "newsletter_criteria_edomex": {
+    "tag": "div",
+    "attrs": {
+    "class":"accordion-collapse collapse"
+    }},    
+    "newsletter_criteria_edomex_1": {
+    "tag": "div",
+    "attrs": {
+    "class":"field__item"
+    }},    "newsletter_criteria_edomex_2": {
+    "tag": "a",
+    "attrs": {
+    "target":"_blank"
+    }}
+
+
+ 
+
+}
